@@ -1,0 +1,32 @@
+# Local environments and IDE settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Work orders and deliverables
+orders/
+output/
+inbox/
+outbox/
+private/
+tmp/
+*.[Dd][Ww][Gg]
+*.[Dd][Xx][Ff]
+*.[Pp][Dd][Ff]
+*.bak
+*.dwl
+*.dwl2
+*.zip
