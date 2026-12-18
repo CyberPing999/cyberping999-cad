@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "dwg_version": "R2018",
+  "paper": "A4",
+  "regressions": [
+    "arc",
+    "block",
+    "bulge",
+    "chinese",
+    "diameter",
+    "dim-assoc",
+    "rotated-text",
+    "text-origin",
+    "vertical"
+  ]
+}

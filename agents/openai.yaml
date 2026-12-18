@@ -1,0 +1,13 @@
+interface:
+  display_name: Ping999+ CAD 绘图助手
+  short_description: 按中文要求或图片绘制二维 CAD，读写 DWG、核对标注并复用已验证的经验
+  default_prompt: 用 $ping999-cad 按我的描述或来图绘制可编辑的二维 CAD 图纸，核对尺寸，交付 DWG、DXF 和 PDF。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
