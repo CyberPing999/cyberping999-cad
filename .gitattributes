@@ -1,0 +1,2 @@
+* text=auto eol=lf
+scripts/vendor/acad-ts.mjs -text
